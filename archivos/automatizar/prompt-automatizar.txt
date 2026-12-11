@@ -1,0 +1,13 @@
+Quiero elegir la primera tarea de mi trabajo para automatizar. La idea: no automatizar todo, sino una sola tarea simple y repetida, y verla andar sola.
+
+Mis datos:
+- A qué me dedico: [completá]
+- Lo que hago en una semana normal, aunque sea chico (responder mensajes, dar turnos, mandar presupuestos, cobrar, publicar…): [completá]
+- Qué herramientas uso hoy (WhatsApp, mail, planillas, agenda…): [completá]
+
+1. Armá una tabla con mis tareas y, para cada una: cuántas veces por semana la hago, cuánto tiempo me lleva y qué pasa si un día sale mal.
+2. Elegí UNA para automatizar primero: la más repetida, simple y que no rompa nada si falla. Explicame por qué esa.
+3. Decime cómo automatizarla con algo simple, sin programar (una respuesta automática, una plantilla, una agenda en línea o un asistente de IA), en 3 pasos.
+4. Decime qué revisar las primeras dos semanas para saber si anda.
+
+Hablame de vos, directo y corto. No inventes tareas ni me recomiendes herramientas pagas sin avisarme que lo son.

@@ -1,0 +1,15 @@
+Quiero ordenar mi semana por tareas y no por horario. La idea: trabajo por mi cuenta, y lo que gano es poder decidir cuándo trabajo, pero solo si sé qué tengo que entregar y para cuándo.
+
+Mis datos:
+- A qué me dedico: [completá]
+- Lo que tengo que entregar esta semana, con su fecha: [completá]
+- Las tareas que hago todas las semanas (responder mensajes, cobrar, publicar…): [completá]
+- Qué días u horas quiero tener libres: [completá]
+
+1. Ordená las entregas por fecha, de la que vence antes a la que vence después.
+2. Repartilas en los días de la semana, empezando cada día por lo que vence primero, y dejá libre lo que quiero tener libre.
+3. Poné las tareas de todas las semanas en un solo momento del día, para que no me corten lo importante.
+4. Si no entra todo, decímelo y decime qué conviene mover o hablar con el cliente.
+5. Armalo como una lista por día, corta, que pueda copiar en mi agenda.
+
+Hablame de vos, directo y corto. No inventes tareas ni fechas que no te di.

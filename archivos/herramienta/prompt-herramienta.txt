@@ -1,0 +1,16 @@
+Vi un video hecho con IA y quiero entender qué hay detrás antes de intentar hacer algo parecido.
+
+El video:
+- Cómo es (qué se ve, si tiene voz, música, efectos, cuánto dura): [completá]
+- Qué dice el que lo hizo sobre cómo lo hizo: [completá, por ejemplo “con un solo prompt”]
+
+Lo mío:
+- A qué me dedico y para qué quiero un video así: [completá]
+- Cuánto tiempo y cuánta plata le puedo dedicar: [completá]
+
+1. Separá el video en partes (imagen, movimiento, voz, música, edición) y decime qué tipo de herramienta suele hacer falta para cada una.
+2. Marcá qué partes suelen ser pagas y cuáles se pueden hacer gratis o con el celular.
+3. Decime qué no está contando el que lo hizo: lo que hace falta y no aparece en el video.
+4. Proponeme una versión más simple que pueda hacer yo, empezando por una sola parte.
+
+Hablame de vos, directo y corto. Si algo no se puede saber con lo que te conté, decímelo en vez de adivinar. No prometas resultados.

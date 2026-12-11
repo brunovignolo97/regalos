@@ -1,0 +1,16 @@
+Quiero pensar qué siente mi cliente en cada momento del año. La idea: no hablarle siempre igual, sino a una persona que necesita cosas distintas según el día, el mes y la época.
+
+Mis datos:
+- Qué vendo: [completá]
+- Quiénes me compran: [completá]
+- En qué épocas o días me compran más y menos, si lo sé: [completá]
+- Dónde estoy (ciudad o país): [completá]
+
+1. Armá una tabla con los 12 meses. Para cada uno, si aplica:
+   - qué le pasa a mi cliente ese mes que tenga que ver con lo que vendo;
+   - cómo se siente, en una palabra;
+   - una idea de posteo para ese momento, publicada unas semanas antes.
+2. Marcá los 3 momentos más fuertes del año.
+3. Decime también un momento del mes (principio, mitad o fin) y de la semana en que conviene ofrecer, y por qué.
+
+Hablame de vos, directo y corto. No inventes datos de mi negocio ni prometas resultados.

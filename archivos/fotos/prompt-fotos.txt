@@ -1,0 +1,15 @@
+Quiero revisar las imágenes que uso en mis redes para no perder la confianza de mis clientes. La idea: para entretener vale todo, pero cuando alguien me va a pagar, lo que muestro tiene que ser lo más real posible.
+
+Mis datos:
+- A qué me dedico: [completá]
+- Las imágenes que uso o pienso usar, una por línea (qué muestran y si son reales, retocadas o hechas con IA): [completá]
+
+1. Para cada imagen, decime una de estas tres:
+   - ✅ Va: es real o es una ilustración que se nota que no es real.
+   - ⚠️ Va, avisando: hecha o cambiada con IA, y hay que decirlo en el posteo.
+   - ❌ No va: muestra un lugar, un resultado o una persona que no existe, o algo que no puedo cumplir.
+   Con una línea de por qué.
+2. Para cada ❌, proponé una foto real que pueda sacar yo para reemplazarla.
+3. Escribí una línea corta para avisar en un posteo que una imagen está hecha con IA.
+
+Hablame de vos, directo y corto. No inventes datos de mi negocio.

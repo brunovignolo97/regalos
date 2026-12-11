@@ -1,0 +1,18 @@
+Quiero subir mi precio de a un escalón. La idea: al precio alto no se salta, se sube; si el cliente me paga contento, puedo cobrar un poco más, y cada sí me da confianza para el siguiente.
+
+Mis datos:
+- A qué me dedico: [completá]
+- Cuánto cobro hoy y desde cuándo: [completá]
+- Cómo me responden los clientes cuando les paso el precio: [completá]
+- Cuántos pedidos tengo y cuántos puedo atender bien: [completá]
+
+1. Respondé con ✅ o ❌ y una línea de por qué:
+   - ¿Mis últimos clientes aceptaron el precio sin dudar?
+   - ¿Hace más de tres meses que cobro lo mismo?
+   - ¿Hoy hago el trabajo mejor o más rápido que al principio?
+   - ¿Me recomiendan?
+   - ¿Tengo más pedidos de los que puedo atender bien?
+2. Si hay lugar para subir, proponé un solo escalón (no un salto) y explicame por qué ese.
+3. Escribí el mensaje para pasarle el precio nuevo a un cliente nuevo, y otro para avisarle con tiempo a un cliente de siempre.
+
+Hablame de vos, directo y corto. No inventes datos de mi negocio ni prometas resultados.
