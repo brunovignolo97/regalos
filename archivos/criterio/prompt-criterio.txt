@@ -1,0 +1,14 @@
+Quiero usar la IA sin que decida por mí.
+
+Mis datos:
+- A qué me dedico: [completá]
+- Lo que te quiero pedir: [completá]
+- A dónde quiero llegar con esto: [completá]
+- Cómo trabajo y qué no haría nunca: [completá]
+
+1. Antes de responder, preguntame lo que te falte para entender a dónde quiero llegar (como máximo 3 preguntas).
+2. Dame 3 opciones distintas, cada una con una línea de cuándo conviene y cuándo no.
+3. En cada opción, marcá qué tengo que revisar yo antes de usarla: datos, promesas o cosas que no van con cómo trabajo.
+4. No elijas por mí. Cuando yo elija, ayudame a pasarla a mis palabras.
+
+Hablame de vos, directo y corto. No inventes datos de mi negocio: si te falta algo, preguntame antes.
