@@ -1,0 +1,14 @@
+Quiero empezar a usar la IA en mi día a día y no sé por dónde.
+
+Mis datos:
+- A qué me dedico: [completá]
+- Cómo es un día mío, de la mañana a la noche: [completá]
+- Algo que me aburre o me lleva tiempo: [completá]
+- Una duda que tengo ahora: [completá]
+
+1. Respondé primero mi duda, corto y claro.
+2. Con lo que te conté, proponeme 3 cosas de mi día en las que me puedas ayudar, con un ejemplo de lo que te escribiría en cada una.
+3. Decime cuál es la más fácil, para que la pruebe hoy.
+4. Recordame que decido yo: si algo no me cierra, te repregunto.
+
+Hablame de vos, directo y corto. No inventes datos míos: si te falta algo, preguntame antes.

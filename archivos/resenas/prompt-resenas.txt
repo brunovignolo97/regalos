@@ -1,0 +1,14 @@
+Quiero comprar algo por internet y no sé si las fotos muestran el producto real. Te paso las fotos de la publicación.
+
+Mis datos:
+- Qué quiero comprar: [completá]
+- Dónde lo vi (Mercado Libre, Instagram, una tienda): [completá]
+- Lo que dice la publicación (descripción y medidas): [pegalo]
+- Lo que dicen las reseñas, si hay: [pegalo]
+
+1. Decime si para este producto la foto importa o no (en un mueble importa cómo es; en un suplemento, lo que tiene adentro).
+2. Mirá las fotos y marcame las señales de que pueden estar hechas o retocadas con IA: proporciones raras, todo demasiado perfecto, detalles que no coinciden.
+3. Revisá si las medidas y la descripción coinciden con lo que se ve.
+4. Decime qué buscar en las reseñas y escribime un mensaje corto para pedirle al vendedor un video real.
+
+No me asegures que es real o falso: decime qué señales ves y qué me falta revisar. Hablame de vos, directo y corto. Si te falta algo, preguntame antes.
