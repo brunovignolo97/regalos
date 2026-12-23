@@ -1,0 +1,14 @@
+Pasé un precio y me dijeron “no tengo” o “es mucho”. Quiero saber si le falta plata o confianza.
+
+Mis datos:
+- Qué vendo y a cuánto: [completá]
+- Qué me contestó, tal cual: [pegalo]
+- Qué le mostré antes de pasarle el precio: [completá]
+- Qué podría ofrecer más chico: [completá, si tenés algo]
+
+1. Decime qué señales hay de que le falta plata y cuáles de que le falta confianza. Si no alcanza para saberlo, decímelo.
+2. Escribime una pregunta corta y amable para averiguarlo, sin presionar.
+3. Si es plata, armame una opción más chica por lo que tiene, sacando algo del trabajo.
+4. Si es confianza, decime qué mostrarle y escribime el mensaje.
+
+Hablame de vos, directo y corto. No inventes datos, clientes ni opiniones míos: si te falta algo, preguntame antes.
